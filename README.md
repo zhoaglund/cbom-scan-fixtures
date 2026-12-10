@@ -8,6 +8,7 @@ All fixtures are synthetic. The self-signed certificates and SSH key are public 
 | --- | --- |
 | python/hashes.py | MD5 and SHA-1 in non-security mode, SHA-256, HMAC-SHA-512 |
 | java/CryptoSamples.java | AES-GCM, AES-ECB with PKCS5Padding, SHA256withRSA, Ed25519 |
+| csharp/CryptoSamples.cs | SHA-256, AES-256-CBC with PKCS7 padding, RSA-2048 with SHA-256 and PKCS#1 v1.5 signature padding |
 | node/crypto-samples.js | AES-256-GCM, ChaCha20-Poly1305 |
 | config/nginx-tls.conf | TLS 1.2 and 1.3, two ECDHE-RSA AES-GCM cipher suites configured for TLS 1.2 |
 | certs/rsa-2048.pem | X.509, RSA 2048 public key, SHA-256 with RSA signature |
