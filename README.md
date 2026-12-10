@@ -6,7 +6,8 @@ All fixtures are synthetic. The self-signed certificates and SSH key are public 
 
 | File under fixtures/ | Expected cryptographic evidence |
 | --- | --- |
-| python/hashes.py | MD5 and SHA-1 in non-security mode, SHA-256, HMAC-SHA-512 |
+| python/hashes.py | MD5 and SHA-1 in non-security mode, SHA-256, SHA-512, HMAC-SHA-256 |
+| python/cryptography_samples.py | AES-256-GCM, RSA-2048 with SHA-256 and PKCS#1 v1.5 signature padding |
 | java/CryptoSamples.java | AES-GCM, AES-ECB with PKCS5Padding, SHA256withRSA, Ed25519 |
 | csharp/CryptoSamples.cs | SHA-256, AES-256-CBC with PKCS7 padding, RSA-2048 with SHA-256 and PKCS#1 v1.5 signature padding |
 | node/crypto-samples.js | AES-256-GCM, ChaCha20-Poly1305 |
@@ -16,3 +17,5 @@ All fixtures are synthetic. The self-signed certificates and SSH key are public 
 | certs/ecdsa-p256.der | Same P-256 certificate in DER encoding |
 | certs/ssh-ed25519.pub | OpenSSH Ed25519 public key |
 | controls/plaintext.txt | No cryptography |
+
+The Python fixtures can be scanned as source. Running `python/hashes.py` only requires Python 3.9 or newer. Running `python/cryptography_samples.py` also requires the `cryptography` package.
